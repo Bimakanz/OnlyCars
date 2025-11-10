@@ -11,7 +11,8 @@ class EventController extends Controller
      */
     public function index()
     {
-        return view("event");
+         $event = Event::all();
+        return view('event', compact('event'));
     }
 
     /**

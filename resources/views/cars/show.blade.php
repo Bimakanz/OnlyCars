@@ -2,7 +2,7 @@
 
 @extends('layouts.main')
 
-@section('title', 'Detail cars - ' . $cars->nama_mobil)
+@section('title', 'Detail cars - ' . $cars->nama_cars)
 
 @section('content')
 <div class="min-h-screen bg-gradient-to-tr from-indigo-50 via-white to-pink-50 flex justify-center items-start pt-16 px-4 sm:px-6 lg:px-8 pb-10">
